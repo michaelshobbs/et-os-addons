@@ -1,6 +1,6 @@
 [submodule "emcomm-tools-os-community"]
 	path = emcomm-tools-os-community
 	url = https://github.com/thetechprepper/emcomm-tools-os-community
-	branch = main
+	branch = emcomm-tools-os-community-20261229-r7.1-build5
 [submodule]
 	emcomm-tools-os-community = main
